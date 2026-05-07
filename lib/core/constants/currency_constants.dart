@@ -1,0 +1,1 @@
+const String tgnCurrencyName = 'TGN';

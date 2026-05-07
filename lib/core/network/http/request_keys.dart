@@ -1,0 +1,29 @@
+abstract class RequestKeys {
+  static const String apiKey = 'Api-Key';
+  static const String publicKey = 'Public-Key';
+  static const String deriver = 'deriver';
+  static const String phoneNumber = 'phoneNumber';
+  static const String email = 'email';
+  static const String region = 'region';
+  static const String otp = 'oneTimePassword';
+  static const String bearerToken = 'token';
+  static const String username = 'username';
+  static const String files = 'files';
+  static const String questionsFile = 'questionsFile';
+  static const String recoveryFile = 'recoveryFile';
+  static const String invoices = 'invoices';
+  static const String invoice = 'invoice';
+  static const String contracts = 'contracts';
+  static const String contract = 'contract';
+  static const String sub = 'sub';
+  static const String applicationJson = 'application/json';
+  static const String applicationoctetStream = 'application/octet-stream';
+  static const String contactsHash = 'contactsHash';
+  static const String contacts = 'contacts';
+  static const String eventType = 'event';
+  static const String deviceId = 'deviceId';
+  static const String senderName = 'senderName';
+  static const String random = 'random';
+  static const String crmWalletId = 'crmWalletId';
+  static const String pubkeyBase64 = 'pubkeyBase64';
+}

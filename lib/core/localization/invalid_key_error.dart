@@ -1,0 +1,3 @@
+class InvalidKeyError {
+  const InvalidKeyError();
+}

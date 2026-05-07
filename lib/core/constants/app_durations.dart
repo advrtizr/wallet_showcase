@@ -1,0 +1,10 @@
+const Duration notificationDuration = Duration(milliseconds: 3000);
+const Duration notificationInterval = Duration(milliseconds: 4000);
+const Duration pincodeShakeDuration = Duration(milliseconds: 500);
+const Duration splashPageDuration = Duration(milliseconds: 1000);
+const Duration connectivityCheckDelay = Duration(milliseconds: 1000);
+const Duration pinLockTimeout = Duration(milliseconds: 300000);
+const Duration topUpTimeout = Duration(milliseconds: 30000);
+const Duration pollTimeout = Duration(milliseconds: 15000);
+const Duration sessionDropTimeout = Duration(milliseconds: 300000);
+const Duration remoteConfigMinFetchInterval = Duration(milliseconds: 1000);
